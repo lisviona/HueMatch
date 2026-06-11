@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="HueMatch — Platform edukasi interaktif teori warna. Pelajari warna primer, sekunder, tersier, simulasi pencampuran warna, dan uji pemahaman Anda dengan kuis!"
+    />
+    <title>HueMatch</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css" />
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="text-dark">
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white bg-opacity-75 shadow-sm fixed-top" id="mainNavbar" style="backdrop-filter: blur(10px);">
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="#beranda">
+          Hue<span class="text-primary">Match</span>.
+        </a>
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto gap-2 align-items-center mt-3 mt-lg-0 fw-semibold">
+            <li class="nav-item">
+              <a class="nav-link active" href="#beranda">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#materi">Materi</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#simulasi">Simulasi</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#kuis">Kuis</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== BERANDA ===== -->
+    <div id="beranda" style="scroll-margin-top: 80px;">
+      <!-- HERO SECTION -->
+      <section class="py-5 mt-5 d-flex align-items-center" style="min-height: 100vh;">
+        <div class="container py-5">
+          <div class="row justify-content-center text-center">
+            <div class="col-lg-8 animate-in">
+              <h1 class="display-3 fw-bolder mb-4">
+                Belajar<br />
+                <span class="text-primary">Teori Warna</span>
+              </h1>
+
+              <p class="lead text-secondary mx-auto mb-5" style="max-width: 600px;">
+                Dari warna primer yang mendasar hingga skema harmoni profesional
+                desainer. Pelajari teori warna, eksplorasi kombinasi warna, dan
+                evaluasi pemahaman Anda melalui pengalaman belajar interaktif.
+              </p>
+
+              <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="#materi" class="btn btn-primary rounded-pill px-4 py-2 fw-bold text-white shadow-sm">
+                  Mulai Belajar
+                </a>
+                <a href="#simulasi" class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold shadow-sm">
+                  Coba Simulasi
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES SECTION -->
+      <section class="py-5 bg-transparent">
+        <div class="container">
+          <div class="text-center mb-5 animate-in">
+            <h2 class="display-6 fw-bold text-primary">Mengapa Belajar di HueMatch?</h2>
+          </div>
+
+          <div class="row g-4 animate-in animate-delay-1">
+            <div class="col-md-6 col-lg-4">
+              <div class="card border-0 shadow-sm h-100 p-4 rounded-4 bg-danger bg-opacity-10 text-danger">
+                <i class="fi fi-sr-book-alt fs-1 mb-3"></i>
+                <h5 class="fw-bold">Materi Teori Lengkap</h5>
+                <p class="small mb-0 text-dark opacity-75">Bahasan terstruktur warna primer, sekunder, tersier, hingga harmoni visual desainer.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card border-0 shadow-sm h-100 p-4 rounded-4 bg-warning bg-opacity-10 text-warning">
+                <i class="fi fi-sr-palette fs-1 mb-3"></i>
+                <h5 class="fw-bold">Roda Warna Interaktif</h5>
+                <p class="small mb-0 text-dark opacity-75">Visualisasi lingkaran warna yang mempermudah pencarian harmoni warna.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card border-0 shadow-sm h-100 p-4 rounded-4 bg-info bg-opacity-10 text-info">
+                <i class="bi bi-flask-fill fs-1 mb-3"></i>
+                <h5 class="fw-bold">Lab Pencampuran</h5>
+                <p class="small mb-0 text-dark opacity-75">Simulasikan penggabungan dua warna untuk melihat hasil warna, kode HEX, dan RGB.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card border-0 shadow-sm h-100 p-4 rounded-4 bg-primary bg-opacity-10 text-primary">
+                <i class="fi fi-sr-trophy-star fs-1 mb-3"></i>
+                <h5 class="fw-bold">Kuis Interaktif</h5>
+                <p class="small mb-0 text-dark opacity-75">Evaluasi pemahaman Anda melalui soal pilihan ganda dan dapatkan hasil instan.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card border-0 shadow-sm h-100 p-4 rounded-4 bg-success bg-opacity-10 text-success">
+                <i class="fi fi-sr-badge-percent fs-1 mb-3"></i>
+                <h5 class="fw-bold">100% Gratis & Terbuka</h5>
+                <p class="small mb-0 text-dark opacity-75">Semua fitur dapat diakses kapan saja tanpa registrasi dan tanpa biaya tambahan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===== MATERI ===== -->
+    <div id="materi" style="scroll-margin-top: 80px;">
+      <section class="py-5">
+        <div class="container">
+          <div class="row justify-content-center text-center">
+            <div class="col-lg-8 animate-in">
+              <span class="badge rounded-pill bg-primary bg-opacity-10 text-primary px-3 py-2 text-uppercase fw-bold mb-3">Modul 1</span>
+              <h2 class="display-5 fw-bold mb-3">Materi <span class="text-primary">Teori Warna</span></h2>
+              <p class="lead text-secondary mx-auto mb-4">
+                Pelajari konsep warna primer pembentuk semesta grafis, perolehan warna sekunder dan tersier, hingga rumus harmoni visual desainer. Seluruh materi dimuat secara dinamis dari database XML.
+              </p>
+
+              <div class="d-flex flex-wrap justify-content-center gap-2">
+                <a href="#section-pengantar" class="btn btn-outline-primary rounded-pill fw-bold">Pengantar</a>
+                <a href="#section-primer" class="btn btn-outline-primary rounded-pill fw-bold">Primer</a>
+                <a href="#section-sekunder" class="btn btn-outline-primary rounded-pill fw-bold">Sekunder</a>
+                <a href="#section-tersier" class="btn btn-outline-primary rounded-pill fw-bold">Tersier</a>
+                <a href="#section-rgbcmyk" class="btn btn-outline-primary rounded-pill fw-bold">RGB & CMYK</a>
+                <a href="#section-suhu" class="btn btn-outline-primary rounded-pill fw-bold">Panas & Dingin</a>
+                <a href="#section-harmoni" class="btn btn-outline-primary rounded-pill fw-bold">Harmoni</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MATERI CONTENT (from XML) -->
+      <div id="materi-content" class="container pb-5">
+        <div class="text-center py-5">
+          <div class="spinner-border text-primary" role="status"></div>
+          <p class="mt-3 text-secondary">Memuat materi dari database XML...</p>
+        </div>
+      </div>
+
+
+    </div>
+
+    <!-- ===== SIMULASI ===== -->
+    <div id="simulasi" style="scroll-margin-top: 80px;">
+      <section class="py-5">
+        <div class="container">
+          <div class="text-center animate-in">
+            <span class="badge rounded-pill bg-primary bg-opacity-10 text-primary px-3 py-2 text-uppercase fw-bold mb-3">Modul 2</span>
+            <h2 class="display-5 fw-bold mb-3">Simulasi <span class="text-primary">Pencampuran</span></h2>
+            <p class="lead text-secondary mx-auto mb-5" style="max-width: 600px;">
+              Pilih dua warna, tekan tombol "Campurkan!", dan saksikan bagaimana sistem menggabungkan nilai RGB warna tersebut secara real-time disertai informasi detail.
+            </p>
+          </div>
+
+          <div class="row justify-content-center">
+            <div class="col-lg-8 col-xl-7">
+              <div class="card shadow-lg border-0 rounded-4 p-4 p-md-5 animate-in bg-white">
+                <div class="d-flex align-items-center gap-3 mb-4 border-bottom pb-3">
+                  <i class="bi bi-flask-fill fs-2 text-primary"></i>
+                  <h3 class="fw-bold mb-0">Lab Pencampuran Warna</h3>
+                </div>
+
+                <div class="row align-items-center g-3 text-center mb-4">
+                  <div class="col-5">
+                    <label class="fw-bold text-secondary small mb-2"><i class="fi fi-sr-palette me-1"></i> Warna A</label>
+                    <input type="color" id="colorA" value="#FF3E83" class="form-control form-control-color mx-auto shadow-sm" style="width: 80px; height: 80px; border-radius: 50%;" aria-label="Pilih Warna A" />
+                    <div class="badge mt-3 py-2 px-3 fs-6 font-monospace shadow-sm" id="hexA" style="background-color: #FF3E83;">#FF3E83</div>
+                  </div>
+                  <div class="col-2">
+                    <div class="fs-1 fw-bold text-muted">+</div>
+                  </div>
+                  <div class="col-5">
+                    <label class="fw-bold text-secondary small mb-2"><i class="fi fi-sr-palette me-1"></i> Warna B</label>
+                    <input type="color" id="colorB" value="#FFE600" class="form-control form-control-color mx-auto shadow-sm" style="width: 80px; height: 80px; border-radius: 50%;" aria-label="Pilih Warna B" />
+                    <div class="badge mt-3 py-2 px-3 fs-6 font-monospace shadow-sm" id="hexB" style="background-color: #FFE600;">#FFE600</div>
+                  </div>
+                </div>
+
+                <div class="d-flex justify-content-center gap-3 flex-wrap mb-4">
+                  <button id="btn-mix" class="btn btn-primary text-white fw-bold shadow-sm rounded-pill px-4 py-2" onclick="campurkanWarna()">
+                    <i class="bi bi-flask-fill me-2"></i> Campurkan!
+                  </button>
+                  <button id="btn-random" class="btn btn-outline-secondary fw-bold rounded-pill px-4 py-2" onclick="randomColors()">
+                    <i class="fi fi-sr-shuffle me-2"></i> Acak Warna
+                  </button>
+                </div>
+
+                <div id="resultArea" style="display:none;" class="mt-4 border-top pt-4">
+                  <div id="resultPreview" class="rounded-4 d-flex align-items-center justify-content-center shadow-sm mb-4" style="height: 120px;">
+                    <span id="resultHexLabel" class="badge bg-dark bg-opacity-75 fs-5 font-monospace py-2 px-3 shadow"></span>
+                  </div>
+                  
+                  <div class="bg-light p-4 rounded-4 mb-4">
+                    <div class="d-flex justify-content-between border-bottom pb-2 mb-2">
+                      <span class="text-secondary fw-bold"><i class="fi fi-sr-palette me-2"></i> Hasil HEX</span>
+                      <span id="result-hex" class="fw-bold font-monospace"></span>
+                    </div>
+                    <div class="d-flex justify-content-between border-bottom pb-2 mb-2">
+                      <span class="text-secondary fw-bold"><i class="fi fi-sr-circle me-2"></i> Nilai RGB</span>
+                      <span id="result-rgb" class="fw-bold font-monospace"></span>
+                    </div>
+                    <div class="d-flex justify-content-between border-bottom pb-2 mb-2">
+                      <span class="text-secondary fw-bold"><i class="fi fi-sr-brightness me-2"></i> Kecerahan</span>
+                      <span id="result-brightness" class="fw-bold"></span>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                      <span class="text-secondary fw-bold"><i class="fi fi-sr-rainbow me-2"></i> Kategori</span>
+                      <span id="result-category" class="fw-bold text-primary"></span>
+                    </div>
+                  </div>
+                  
+
+
+                  <div class="text-center mt-3">
+                    <button id="btn-copy-hex" class="btn btn-warning text-white fw-bold shadow-sm rounded-pill px-4" onclick="copyHexCode()">
+                      <i class="fi fi-sr-copy me-2"></i> Salin Kode HEX
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===== KUIS ===== -->
+    <div id="kuis" class="bg-transparent" style="scroll-margin-top: 80px;">
+      <section class="py-5 border-top">
+        <div class="container">
+          <div class="text-center animate-in">
+            <span class="badge rounded-pill bg-primary bg-opacity-10 text-primary px-3 py-2 text-uppercase fw-bold mb-3">Modul 3</span>
+            <h2 class="display-5 fw-bold mb-3">Kuis <span class="text-primary">Teori Warna</span></h2>
+            <p class="lead text-secondary mx-auto mb-5" style="max-width: 600px;">
+              Evaluasi pemahaman Anda. Jawab 10 soal pilihan ganda di bawah ini. Anda akan mendapatkan hasil dan penjelasan secara real-time setelah memberikan jawaban!
+            </p>
+          </div>
+
+          <div class="row justify-content-center">
+            <div class="col-lg-8 col-xl-7">
+              <div class="text-center py-5" id="kuis-loader">
+                <div class="spinner-border text-primary" role="status"></div>
+                <p class="mt-3 text-secondary">Memuat bank soal kuis...</p>
+              </div>
+
+              <div id="kuis-area" style="display:none;">
+                <div class="d-flex justify-content-between mb-2 small fw-bold text-secondary">
+                  <span id="progress-text">Soal 0 dari 0</span>
+                  <span class="text-primary" id="answered-text">0 Terjawab</span>
+                </div>
+                
+                <div class="progress mb-4" style="height: 10px;">
+                  <div class="progress-bar bg-primary" id="progressBar" role="progressbar" style="width: 0%"></div>
+                </div>
+
+                <div id="questions-container"></div>
+
+                <div class="text-center mt-5" id="submit-section">
+                  <button id="btn-submit" class="btn btn-primary text-white fw-bold shadow-sm rounded-pill px-5 py-3 fs-5" onclick="submitKuis()">
+                    <i class="fi fi-sr-flag-checkered me-2"></i> Serahkan Jawaban
+                  </button>
+                  <p class="text-muted small fw-bold mt-3">Pastikan Anda telah menjawab seluruh pertanyaan.</p>
+                </div>
+              </div>
+
+              <div class="card shadow-lg border-0 rounded-4 p-5 text-center mb-4 bg-white" id="scoreCard" style="display:none;">
+                <div class="display-1 text-warning mb-3" id="scoreEmoji"><i class="fi fi-sr-party-horn"></i></div>
+                <h1 class="display-1 fw-bolder text-dark mb-0" id="scoreNumber">0</h1>
+                <p class="text-muted fw-bold mb-4">dari 100 poin</p>
+
+                <div class="row g-3 justify-content-center mb-4">
+                  <div class="col-4">
+                    <div class="bg-success bg-opacity-10 rounded-3 p-3 border border-success border-opacity-25">
+                      <h3 class="text-success fw-bold mb-1" id="correct-count">0</h3>
+                      <small class="text-success fw-bold text-uppercase">Benar</small>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <div class="bg-danger bg-opacity-10 rounded-3 p-3 border border-danger border-opacity-25">
+                      <h3 class="text-danger fw-bold mb-1" id="wrong-count">0</h3>
+                      <small class="text-danger fw-bold text-uppercase">Salah</small>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <div class="bg-warning bg-opacity-10 rounded-3 p-3 border border-warning border-opacity-25">
+                      <h3 class="text-warning fw-bold mb-1" id="skip-count">0</h3>
+                      <small class="text-warning fw-bold text-uppercase">Dilewati</small>
+                    </div>
+                  </div>
+                </div>
+
+                <p id="score-message" class="lead fw-semibold text-secondary mb-4"></p>
+
+                <button class="btn btn-primary fw-bold shadow-sm rounded-pill px-4 py-2" onclick="ulangiKuis()">
+                  <i class="fi fi-sr-refresh me-2"></i> Ulangi Kuis
+                </button>
+              </div>
+
+              <div id="review-section" style="display:none;" class="mt-5">
+                <h4 class="fw-bold text-center mb-4"><i class="fi fi-sr-list me-2"></i> Hasil Koreksi Jawaban</h4>
+                <div id="review-container" class="d-flex flex-column gap-3"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-dark text-white text-opacity-75 py-4 text-center mt-auto">
+      <div class="container">
+        <p class="mb-0 small">&copy; 2026 HueMatch &bull; Platform Edukasi Teori Warna</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/xml-loader.js"></script>
+    <script src="js/simulasi.js"></script>
+    <script src="js/kuis.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
